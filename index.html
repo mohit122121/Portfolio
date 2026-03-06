@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohit Raj — Software Developer</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <!-- AOS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#hero">MR<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mob-link">About</a>
+      <a href="#skills" class="mob-link">Skills</a>
+      <a href="#projects" class="mob-link">Projects</a>
+      <a href="#experience" class="mob-link">Experience</a>
+      <a href="#achievements" class="mob-link">Achievements</a>
+      <a href="#contact" class="mob-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <!-- Animated background grid -->
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow" data-aos="fade-up" data-aos-delay="100">👋 Hello, World!</p>
+        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">
+          I'm <span class="accent-text">Mohit Raj</span>
+        </h1>
+        <h2 class="hero-role" data-aos="fade-up" data-aos-delay="300">
+          <span class="role-prefix">A passionate </span>
+          <span id="typed-text" class="typed-accent"></span>
+          <span class="cursor-blink">|</span>
+        </h2>
+        <p class="hero-desc" data-aos="fade-up" data-aos-delay="400">
+          B.Tech student at VIT-AP University. I build clean, scalable software
+          and derive insights from data — turning ideas into impact.
+        </p>
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="500">
+          <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="600">
+          <div class="stat"><span class="stat-num">150+</span><span class="stat-label">LeetCode Solved</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Projects Built</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Internships</span></div>
+        </div>
+      </div>
+
+      <div class="hero-image" data-aos="fade-left" data-aos-delay="300">
+        <div class="img-frame">
+          <div class="img-glow"></div>
+          <img src="IMG_9881.JPG" alt="Mohit Raj" class="profile-img" />
+          <div class="img-badge badge-1"><i class="fab fa-java"></i> Java</div>
+          <div class="img-badge badge-2"><i class="fab fa-python"></i> Python</div>
+          <div class="img-badge badge-3">🏆 Hackathon</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrap" data-aos="fade-right">
+          <div class="about-img-container">
+            <img src="IMG_9881.JPG" alt="Mohit Raj" />
+            <div class="about-img-overlay"></div>
+          </div>
+          <div class="about-card-float">
+            <i class="fas fa-code"></i>
+            <div>
+              <strong>Clean Code</strong>
+              <span>Always</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text" data-aos="fade-left">
+          <h3 class="about-heading">Self-driven developer. Problem solver. Data enthusiast.</h3>
+          <p>
+            I'm a B.Tech Computer Science student at <strong>VIT-AP University</strong>, driven by a genuine curiosity for how software shapes the world. My focus lies at the intersection of <strong>backend development</strong> and <strong>data analytics</strong>.
+          </p>
+          <p>
+            I've solved <strong>150+ LeetCode problems</strong> primarily in Java, sharpening my DSA fundamentals. I've built real-world projects ranging from AI-based threat detection systems to data-driven IPL analytics dashboards.
+          </p>
+          <p>
+            Beyond the code, I participate in hackathons, take on internships, and consistently push to learn new technologies that help me build more meaningful products.
+          </p>
+          <div class="about-tags">
+            <span>Java</span><span>Python</span><span>JavaScript</span>
+            <span>TypeScript</span><span>React</span><span>Data Analytics</span>
+          </div>
+          <a href="mailto:mohitsinghsarkar2003@gmail.com" class="btn btn-primary" style="margin-top:1.5rem;">
+            Get in Touch <i class="fas fa-paper-plane"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Tech Arsenal</h2>
+      </div>
+
+      <div class="skills-top" data-aos="fade-up">
+        <!-- Skill pills grid -->
+        <div class="skill-pills">
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="50"><i class="fab fa-java"></i> Java</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="100"><i class="fab fa-python"></i> Python</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="150"><i class="fab fa-js"></i> JavaScript</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="200"><i class="fab fa-react"></i> React</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="250"><i class="fab fa-html5"></i> HTML5</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="300"><i class="fab fa-css3-alt"></i> CSS3</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="350"><i class="fab fa-node-js"></i> Node.js</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="400"><span>🗄️</span> SQL</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="450"><span>🐼</span> Pandas</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="500"><span>📊</span> Matplotlib</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="550"><span>🤖</span> YOLOv8</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="600"><span>👁️</span> OpenCV</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="650"><i class="fab fa-git-alt"></i> Git</div>
+          <div class="skill-pill" data-aos="zoom-in" data-aos-delay="700"><span>🔷</span> TypeScript</div>
+        </div>
+      </div>
+
+      <!-- Progress bars -->
+      <div class="skills-bars" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="skills-bars-title">Proficiency</h3>
+        <div class="bar-item">
+          <div class="bar-label"><span>Java / DSA</span><span class="bar-pct">88%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="88"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Python / Data Analytics</span><span class="bar-pct">82%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="82"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>JavaScript / TypeScript</span><span class="bar-pct">78%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="78"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>HTML / CSS / React</span><span class="bar-pct">85%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Computer Vision (YOLO / OpenCV)</span><span class="bar-pct">65%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="65"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">03 / Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Featured -->
+        <div class="project-card project-featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80" alt="IPL Analytics" />
+            <div class="project-overlay">
+              <span class="project-tag">Featured</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>🏏 IPL Data Analytics (2009–2023)</h3>
+            <p>Comprehensive performance analysis of 200+ IPL batsmen across 15 seasons. Includes total runs, strike rate, and season consistency trends with Python visualizations.</p>
+            <div class="project-stack">
+              <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Jupyter</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mohit122121" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="proj-link proj-live"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&q=80" alt="AI Threat Detection" />
+          </div>
+          <div class="project-info">
+            <h3>🛡️ AI Threat Detection System</h3>
+            <p>Real-time threat detection using YOLOv8, OpenCV, and MediaPipe. Built during a hackathon as a functional prototype.</p>
+            <div class="project-stack">
+              <span>Python</span><span>YOLOv8</span><span>OpenCV</span><span>MediaPipe</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mohit122121" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1504608524841-42584120d693?w=600&q=80" alt="Weather App" />
+          </div>
+          <div class="project-info">
+            <h3>🌦️ Weather App</h3>
+            <p>Real-time weather application with live API integration, forecast display, and clean UI built with TypeScript.</p>
+            <div class="project-stack">
+              <span>TypeScript</span><span>REST API</span><span>CSS3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mohit122121/PRODIGY_WD_05" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Stopwatch" />
+          </div>
+          <div class="project-info">
+            <h3>⏱️ Interactive Stopwatch</h3>
+            <p>Stopwatch with start, pause, reset and lap functionality. Focus on smooth UI and precise timing logic.</p>
+            <div class="project-stack">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mohit122121/PRODIGY_WD_02" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&q=80" alt="To-Do App" />
+          </div>
+          <div class="project-info">
+            <h3>📝 To-Do List App</h3>
+            <p>Task management app with add, edit, delete, and mark-complete features. Clean and intuitive interface.</p>
+            <div class="project-stack">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mohit122121/-SCT_TrackCode_Task02" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1605732562742-3023a888e56e?w=600&q=80" alt="QR Code Generator" />
+          </div>
+          <div class="project-info">
+            <h3>🔳 QR Code Generator</h3>
+            <p>Generates QR codes dynamically from any text or URL input using JavaScript with instant preview.</p>
+            <div class="project-stack">
+              <span>JavaScript</span><span>HTML</span><span>CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/mohit122121/skillcraft-qr-code-project" target="_blank" class="proj-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE / TIMELINE ========== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">04 / Experience</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-date">2024 — Present</span>
+            <h3>B.Tech Computer Science</h3>
+            <p class="tl-org"><i class="fas fa-university"></i> VIT-AP University, Andhra Pradesh</p>
+            <p>Pursuing Bachelor of Technology in Computer Science with focus on Software Engineering, Data Structures & Algorithms, and Data Analytics.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-date">2024</span>
+            <h3>Web Development Intern</h3>
+            <p class="tl-org"><i class="fas fa-building"></i> Prodigy Infotech / SkillCraft</p>
+            <p>Developed responsive web applications including Stopwatch, Calculator, and To-Do List app. Focused on code structure, UI design, and clean maintainable code.</p>
+            <div class="tl-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-date">2024</span>
+            <h3>IPL Data Analytics Project</h3>
+            <p class="tl-org"><i class="fas fa-chart-bar"></i> Academic / Personal Project</p>
+            <p>Analyzed IPL dataset spanning 2009–2023 with 15 seasons and 200+ batsmen. Performed full data pipeline: cleaning, trend analysis, and visualization.</p>
+            <div class="tl-tags"><span>Python</span><span>Pandas</span><span>Matplotlib</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item right" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tl-date">2023</span>
+            <h3>Hackathon — AI Threat Detection</h3>
+            <p class="tl-org"><i class="fas fa-trophy"></i> VIT-AP Hackathon</p>
+            <p>Built an AI-based real-time threat detection system as part of a team. Delivered a functional prototype using YOLOv8, OpenCV, and MediaPipe under time constraints.</p>
+            <div class="tl-tags"><span>YOLOv8</span><span>OpenCV</span><span>Python</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS ========== -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">05 / Achievements</span>
+        <h2 class="section-title">Recognition & Certs</h2>
+      </div>
+
+      <div class="achieve-grid">
+
+        <div class="achieve-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="achieve-icon">🏆</div>
+          <h3>Hackathon Finalist</h3>
+          <p>Developed AI-based threat detection system — VIT-AP University Hackathon 2023</p>
+          <span class="achieve-year">2023</span>
+        </div>
+
+        <div class="achieve-card" data-aos="zoom-in" data-aos-delay="150">
+          <div class="achieve-icon">💻</div>
+          <h3>150+ LeetCode Problems</h3>
+          <p>Solved 150+ DSA problems in Java across Arrays, Trees, Graphs, and DP categories</p>
+          <span class="achieve-year">Ongoing</span>
+        </div>
+
+        <div class="achieve-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="achieve-icon">🎓</div>
+          <h3>Web Dev Internship Certificate</h3>
+          <p>Completed Web Development Internship at Prodigy Infotech with exemplary performance</p>
+          <span class="achieve-year">2024</span>
+        </div>
+
+        <div class="achieve-card" data-aos="zoom-in" data-aos-delay="250">
+          <div class="achieve-icon">📊</div>
+          <h3>Data Analytics Certification</h3>
+          <p>Completed Python for Data Analytics — covered Pandas, NumPy, and data visualization</p>
+          <span class="achieve-year">2024</span>
+        </div>
+
+        <div class="achieve-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="achieve-icon">🌐</div>
+          <h3>Full-Stack Web Projects</h3>
+          <p>Built and deployed 6+ web applications covering frontend and backend development</p>
+          <span class="achieve-year">2023–24</span>
+        </div>
+
+        <div class="achieve-card" data-aos="zoom-in" data-aos-delay="350">
+          <div class="achieve-icon">🤖</div>
+          <h3>Computer Vision Project</h3>
+          <p>Successfully implemented real-time object detection pipeline using YOLOv8 & OpenCV</p>
+          <span class="achieve-year">2023</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">06 / Contact</span>
+        <h2 class="section-title">Let's Talk</h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info" data-aos="fade-right">
+          <p class="contact-intro">
+            I'm always open to interesting conversations, collaborations, and new opportunities.
+            Whether you want to build something together or just say hi — my inbox is open.
+          </p>
+          <div class="contact-items">
+            <a href="mailto:mohitsinghsarkar2003@gmail.com" class="contact-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="ci-label">Email</span>
+                <span class="ci-value">mohitsinghsarkar2003@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/mohit-raj-9a958231b" target="_blank" class="contact-item">
+              <div class="ci-icon"><i class="fab fa-linkedin"></i></div>
+              <div>
+                <span class="ci-label">LinkedIn</span>
+                <span class="ci-value">linkedin.com/in/mohit-raj</span>
+              </div>
+            </a>
+            <a href="https://github.com/mohit122121" target="_blank" class="contact-item">
+              <div class="ci-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="ci-label">GitHub</span>
+                <span class="ci-value">github.com/mohit122121</span>
+              </div>
+            </a>
+            <div class="contact-item no-link">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="ci-label">Location</span>
+                <span class="ci-value">Patna, Bihar, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-aos="fade-left">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What's it about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me what's on your mind..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <a class="logo" href="#hero">MR<span class="logo-dot">.</span></a>
+      <p class="footer-copy">© 2026 Mohit Raj — Designed & Built with ❤️</p>
+      <div class="footer-socials">
+        <a href="https://github.com/mohit122121" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/mohit-raj-9a958231b" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:mohitsinghsarkar2003@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <a href="#hero" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
